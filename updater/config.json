@@ -1,0 +1,60 @@
+{
+  "quotes": [
+    {"sym": "^KS11", "name": "코스피", "group": "지수", "dp": 2},
+    {"sym": "^KQ11", "name": "코스닥", "group": "지수", "dp": 2},
+    {"sym": "^GSPC", "name": "S&P 500", "group": "지수", "dp": 2},
+    {"sym": "^IXIC", "name": "나스닥", "group": "지수", "dp": 2},
+    {"sym": "^SOX", "name": "필라델피아 반도체", "group": "지수", "dp": 2},
+
+    {"sym": "329180.KS", "name": "HD현대중공업", "group": "조선", "dp": 0, "earn": true},
+    {"sym": "009540.KS", "name": "HD한국조선해양", "group": "조선", "dp": 0, "earn": true},
+    {"sym": "042660.KS", "name": "한화오션", "group": "조선", "dp": 0, "earn": true},
+    {"sym": "010140.KS", "name": "삼성중공업", "group": "조선", "dp": 0, "earn": true},
+
+    {"sym": "005930.KS", "name": "삼성전자", "group": "반도체", "dp": 0, "earn": true},
+    {"sym": "000660.KS", "name": "SK하이닉스", "group": "반도체", "dp": 0, "earn": true},
+    {"sym": "042700.KS", "name": "한미반도체", "group": "반도체", "dp": 0, "earn": true},
+
+    {"sym": "NVDA", "name": "엔비디아", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "MU", "name": "마이크론", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "TSM", "name": "TSMC (ADR)", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "AVGO", "name": "브로드컴", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "AAPL", "name": "애플", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "MSFT", "name": "마이크로소프트", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "GOOGL", "name": "알파벳", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "AMZN", "name": "아마존", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "META", "name": "메타", "group": "미국 빅테크", "dp": 2, "earn": true},
+    {"sym": "TSLA", "name": "테슬라", "group": "미국 빅테크", "dp": 2, "earn": true},
+
+    {"sym": "CL=F", "name": "WTI 원유", "sub": "달러/배럴", "group": "원자재", "dp": 2},
+    {"sym": "BZ=F", "name": "브렌트유", "sub": "달러/배럴", "group": "원자재", "dp": 2},
+    {"sym": "GC=F", "name": "금", "sub": "달러/온스", "group": "원자재", "dp": 1},
+
+    {"sym": "DX-Y.NYB", "name": "달러지수 (DXY)", "group": "환율", "dp": 2},
+    {"sym": "KRW=X", "name": "원/달러", "sub": "USD/KRW", "group": "환율", "dp": 1},
+    {"sym": "JPYKRW=X", "name": "원/100엔", "sub": "JPY/KRW ×100", "group": "환율", "dp": 2, "mul": 100},
+    {"sym": "EURKRW=X", "name": "원/유로", "sub": "EUR/KRW", "group": "환율", "dp": 1},
+    {"sym": "CNYKRW=X", "name": "원/위안", "sub": "CNY/KRW", "group": "환율", "dp": 2},
+    {"sym": "JPY=X", "name": "엔/달러", "sub": "USD/JPY", "group": "환율", "dp": 2},
+    {"sym": "EURUSD=X", "name": "달러/유로", "sub": "EUR/USD", "group": "환율", "dp": 4},
+
+    {"sym": "^TNX", "name": "미 국채 10년", "sub": "금리 %", "group": "금리", "dp": 3}
+  ],
+  "news": [
+    {"cat": "ship",  "q": "조선주 OR 조선업 수주", "lang": "ko"},
+    {"cat": "ship",  "q": "HD현대중공업 OR 한화오션 OR 삼성중공업", "lang": "ko"},
+    {"cat": "semi",  "q": "반도체 주가 삼성전자 SK하이닉스", "lang": "ko"},
+    {"cat": "semi",  "q": "semiconductor stocks Nvidia memory", "lang": "en"},
+    {"cat": "us",    "q": "뉴욕증시 마감", "lang": "ko"},
+    {"cat": "us",    "q": "Wall Street stocks earnings", "lang": "en"},
+    {"cat": "macro", "q": "연준 금리 OR FOMC", "lang": "ko"},
+    {"cat": "macro", "q": "Federal Reserve rates inflation", "lang": "en"},
+    {"cat": "cmdty", "q": "국제유가 OR 금값", "lang": "ko"},
+    {"cat": "cmdty", "q": "oil prices OR gold prices", "lang": "en"},
+    {"cat": "fx",    "q": "원달러 환율 OR 엔화 OR 달러인덱스", "lang": "ko"},
+    {"cat": "world", "q": "세계 경제 OR 글로벌 경기", "lang": "ko"},
+    {"cat": "world", "q": "global economy markets", "lang": "en"}
+  ],
+  "news_per_query": 10,
+  "news_max_age_days": 4
+}
